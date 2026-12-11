@@ -2,6 +2,14 @@
 
 Develop a cross-device desktop-sharing application derived from TwinDesk.
 
+## Dependency update, 12 December 2026
+
+The `fix/dependency-advisories-20261212` branch upgrades the desktop WebSocket package to 8.23.2. The root and macOS manifests now use Electron 44.12.2. Windows and Linux use Electron 43.9.2 and Electron Builder 26.18.0. Electron 43 preserves the clipboard APIs used on Windows and Linux; Electron 44 removes those APIs. Migrate those clipboard calls before the Electron 43 support window ends in January 2027.
+
+The fast file transfer test needs OpenSSL. On Windows the test runner also searches the installed Git for Windows tools without changing the user or system path. The root audit fell from 41 findings to zero after the unused Netlify CLI was removed and the remaining packages were updated. The Windows and Linux audits fell from 25 to 12 each; macOS fell from 14 to 12. Each remaining desktop audit reports one high and eleven moderate findings in packaging dependencies. Stable Electron Builder does not yet accept the patched major versions of tar and minimatch. The full website audit and all five audits excluding development dependencies reported no findings. The website manifest, hosted checks, signing and release configuration are unchanged.
+
+Script-disabled clean installs passed for all five lockfiles. The 44 root tests, macOS preload and geometry fixtures, 28 mocked website tests, static website validation and the release source guard passed. Each of the four updated WebSocket installs passed a loopback message test. No test attempted a non-loopback connection. Electron and native installer builds, Android packaging, live pairing and hosted deployment were not run.
+
 ## Work at 5 November 2026
 
 Source baseline: [main at f9dd53a3](https://github.com/Sajeevanveeriah/DuoDesk/commit/f9dd53a3cac439110ddb6da2f0738ec6457d29d0). Use the linked revision to distinguish these changes from later work.
@@ -22,7 +30,3 @@ GitHub showed no open pull requests or issues at this revision. Check the [work 
 Local commands declared in [package.json](package.json): `npm run test`. Record the command and result against the revision tested.
 
 GitHub returned no check results for this source revision. Runtime verification is unconfirmed in this snapshot.
-
-## Next handoff
-
-When pausing, replace the dated snapshot with the active branch or revision, what changed, the checks actually run and their results, and the first unfinished action. Record any blocker or decision the next person needs. Keep private data and credentials out of this file.

@@ -9,9 +9,8 @@
     "preview": "electron test/window.js"
   },
   "devDependencies": {
-    "electron": "^44.7.0",
-    "netlify-cli": "^23.11.0",
+    "electron": "^44.12.2",
     "playwright": "^1.56.0",
-    "ws": "^8.22.1"
+    "ws": "^8.23.2"
   }
 }
