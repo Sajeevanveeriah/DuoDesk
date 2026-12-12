@@ -14,10 +14,10 @@
     "dist": "node installer/build.js"
   },
   "dependencies": {
-    "ws": "^8.18.0"
+    "ws": "^8.23.2"
   },
   "devDependencies": {
-    "electron": "^38.0.0",
-    "electron-builder": "26.0.12"
+    "electron": "^43.9.2",
+    "electron-builder": "26.18.0"
   }
 }

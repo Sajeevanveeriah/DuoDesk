@@ -15,13 +15,11 @@
     "test:input": "powershell -NoProfile -File ../windows-helper/tests/run-policy.ps1"
   },
   "dependencies": {
-    "ws": "^8.18.0"
+    "ws": "^8.23.2"
   },
   "devDependencies": {
-    "electron": "^38.0.0",
-    "electron-builder": "26.0.12"
+    "electron": "^43.9.2",
+    "electron-builder": "26.18.0"
   },
-  "allowScripts": {
-    "electron@38.8.6": true
-  }
+  "allowScripts": {}
 }
