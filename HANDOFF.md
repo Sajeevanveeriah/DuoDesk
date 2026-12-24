@@ -2,6 +2,10 @@
 
 Develop a cross-device desktop-sharing application derived from TwinDesk.
 
+## 24 December 2026 | Patch Electron packaging tools on all three platforms
+
+Use Node.js 22 or later for packaging. The macOS, Linux and Windows builds use patched tar and minimatch releases and resolve app-builder-lib to semver 7.8.6. Audit each platform lockfile separately from the root. The updated npm lockfiles returned no known vulnerabilities in the 24 December audit.
+
 ## Dependency update, 12 December 2026
 
 The `fix/dependency-advisories-20261212` branch upgrades the desktop WebSocket package to 8.23.2. The root and macOS manifests now use Electron 44.12.2. Windows and Linux use Electron 43.9.2 and Electron Builder 26.18.0. Electron 43 preserves the clipboard APIs used on Windows and Linux; Electron 44 removes those APIs. Migrate those clipboard calls before the Electron 43 support window ends in January 2027.

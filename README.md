@@ -833,3 +833,7 @@ for details.
 ## Project handoff
 
 Read the [project handoff](HANDOFF.md) for current work, checks and the next step.
+
+## Dependency maintenance, 24 December 2026
+
+Use Node.js 22 or later for packaging. The macOS, Linux and Windows builds use patched tar and minimatch releases and resolve app-builder-lib to semver 7.8.6. Audit each platform lockfile separately from the root.
