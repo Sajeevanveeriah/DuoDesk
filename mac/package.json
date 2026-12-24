@@ -24,5 +24,12 @@
     "@electron/packager": "^20.3.0",
     "electron": "^44.12.2",
     "electron-builder": "26.18.0"
+  },
+  "overrides": {
+    "tar": "8.2.0",
+    "minimatch@>=7 <11": "11.0.22",
+    "app-builder-lib": {
+      "semver": "7.8.6"
+    }
   }
 }

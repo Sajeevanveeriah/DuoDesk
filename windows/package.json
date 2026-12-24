@@ -21,5 +21,12 @@
     "electron": "^43.9.2",
     "electron-builder": "26.18.0"
   },
-  "allowScripts": {}
+  "allowScripts": {},
+  "overrides": {
+    "tar": "8.2.0",
+    "minimatch@>=7 <11": "11.0.22",
+    "app-builder-lib": {
+      "semver": "7.8.6"
+    }
+  }
 }
